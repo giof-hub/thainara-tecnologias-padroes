@@ -1,0 +1,40 @@
+<h1>Lista de Obras</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Título</th>
+      <th>Ano</th>
+      <th>Tipo</th>
+      <th>Gêneros</th>
+      <th>Ações</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (obra of obras; track obra.id) {
+      <tr>
+        <td>{{ obra.id }}</td>
+        <td>{{ obra.titulo }}</td>
+        <td>{{ obra.anoLancamento }}</td>
+        <td>{{ obra.tipo }}</td>
+
+        <!-- Correção: lista de gêneros -->
+        <td>
+          <span *ngIf="obra.generos?.length > 0">
+            {{ obra.generos.map(g => g.nome).join(', ') }}
+          </span>
+          <span *ngIf="!obra.generos || obra.generos.length === 0">
+            Sem gênero
+          </span>
+        </td>
+
+        <td>
+          <a (click)="editar(obra.id)">Editar</a>
+          <a (click)="excluir(obra.id)">Excluir</a>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

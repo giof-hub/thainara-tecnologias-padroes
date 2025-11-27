@@ -1,0 +1,28 @@
+<div class="container">
+
+  <h2>Minhas Avaliações</h2>
+
+  <div *ngIf="avaliacoes.length === 0">
+    <p>Você ainda não realizou nenhuma avaliação.</p>
+  </div>
+
+  <div class="avaliacao" *ngFor="let av of avaliacoes">
+
+    <h3>{{ av.obra.titulo }}</h3>
+
+    <div class="nota">
+      ⭐ Nota: <strong>{{ av.nota }}</strong>
+    </div>
+
+    <p class="comentario">
+      "{{ av.comentario }}"
+    </p>
+
+    <small class="data">
+      Avaliado em: {{ av.dataAvaliacao }}
+    </small>
+
+    <hr>
+  </div>
+
+</div>

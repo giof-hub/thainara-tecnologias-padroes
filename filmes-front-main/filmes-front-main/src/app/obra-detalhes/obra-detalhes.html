@@ -1,0 +1,34 @@
+<div class="container" *ngIf="obra">
+
+  <h2>{{ obra.titulo }}</h2>
+
+  <div class="info">
+    <p><strong>Tipo:</strong> {{ obra.tipo }}</p>
+    <p><strong>Ano:</strong> {{ obra.anoLancamento }}</p>
+    <p><strong>Nota Média:</strong>  {{ obra.notaMedia || 'Sem avaliações' }}</p>
+  </div>
+
+  <h3>Descrição</h3>
+  <p>{{ obra.descricao }}</p>
+
+  <h3>Gêneros</h3>
+  <ul>
+    <li *ngFor="let g of obra.generos">{{ g.nome }}</li>
+  </ul>
+
+  <button class="btn">Avaliar esta obra</button>
+
+  <h3>Avaliações</h3>
+
+  <div *ngIf="avaliacoes.length === 0">
+    <p>Nenhuma avaliação cadastrada.</p>
+  </div>
+
+  <div class="avaliacao" *ngFor="let av of avaliacoes">
+    <h4> {{ av.nota }}</h4>
+    <p>{{ av.comentario }}</p>
+    <small>{{ av.usuario?.nome }} - {{ av.dataAvaliacao }}</small>
+  </div>
+
+</div>
+<app-avaliacao-form [idObra]="obra.id"></app-avaliacao-form>

@@ -1,0 +1,10 @@
+<div class="container">
+  <h2>Obras em Destaque</h2>
+
+  <div class="grid">
+    <app-obra-card 
+      *ngFor="let obra of obras" 
+      [obra]="obra">
+    </app-obra-card>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+<div class="container">
+
+  <h2>Minhas Obras Favoritas</h2>
+
+  <div *ngIf="favoritos.length === 0">
+    <p>Você ainda não favoritou nenhuma obra.</p>
+  </div>
+
+  <div class="grid">
+    <app-obra-card
+      *ngFor="let obra of favoritos"
+      [obra]="obra">
+    </app-obra-card>
+  </div>
+
+</div>

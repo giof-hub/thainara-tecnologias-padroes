@@ -1,0 +1,13 @@
+<div class="card" [routerLink]="['/obra', obra.id]">
+  <h3>{{ obra.titulo }}</h3>
+
+  <p class="tipo">{{ obra.tipo }}</p>
+
+  <p class="ano">
+    Ano: <strong>{{ obra.anoLancamento }}</strong>
+  </p>
+
+  <div class="nota">
+    ⭐ {{ obra.notaMedia || 'Sem avaliações' }}
+  </div>
+</div>

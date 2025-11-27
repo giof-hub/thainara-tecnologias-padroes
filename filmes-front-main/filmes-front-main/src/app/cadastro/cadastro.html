@@ -1,0 +1,14 @@
+<div class="container">
+  <h2>Cadastro de Usuário</h2>
+
+  <label>Nome:</label>
+  <input type="text" [(ngModel)]="usuario.nome" placeholder="Digite seu nome">
+
+  <label>Email:</label>
+  <input type="email" [(ngModel)]="usuario.email" placeholder="Digite seu email">
+
+  <label>Senha:</label>
+  <input type="password" [(ngModel)]="usuario.senha" placeholder="Digite sua senha">
+
+  <button class="btn" (click)="cadastrar()">Cadastrar</button>
+</div>

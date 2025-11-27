@@ -1,0 +1,14 @@
+<div class="avaliacao-container">
+
+  <h3>Deixar Avaliação</h3>
+
+  <label>Nota (1 a 5):</label>
+  <input type="number" [(ngModel)]="nota" min="1" max="5"/>
+
+  <label>Comentário:</label>
+  <textarea [(ngModel)]="comentario"></textarea>
+
+  <button (click)="enviarAvaliacao()">Enviar Avaliação</button>
+
+  <p class="mensagem">{{ mensagem }}</p>
+</div>

@@ -1,0 +1,25 @@
+.container {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.avaliacao {
+  margin-bottom: 20px;
+}
+
+.nota {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ff9800;
+}
+
+.comentario {
+  font-style: italic;
+  margin: 8px 0;
+}
+
+.data {
+  color: #777;
+}
